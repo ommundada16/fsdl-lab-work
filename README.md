@@ -3,7 +3,7 @@
 Name: Om Mundada
 PRN: 123B1B200
 Division: C
-Subject: Full Stack Development Lab (FSDL)
+Subject: DEVOPS
 
 ## Assignments Included
 
